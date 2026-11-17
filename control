@@ -1,0 +1,9 @@
+Package: com.xiaoyu.islanddrop
+Name: 岛下拉 (IslandDrop)
+Version: 1.0.0-1
+Architecture: iphoneos-arm64
+Description: 灵动岛下拉定位插件（第一版为视图树诊断定位）：保持药丸不横向撑开，收集 SystemAperture 窗口/容器/幕布/内容候选的层级与几何日志，供后续把展开内容定位到药丸正下方；私有类运行时探测，找不到目标不改动原生外观。独立 rootless 插件，仅注入 SpringBoard。
+Maintainer: 小鱼 <xiaoyu@example.com>
+Author: 小鱼 <xiaoyu@example.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit (>= 0.1)
